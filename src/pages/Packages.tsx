@@ -20,20 +20,17 @@ const packages = [
     subtitle: "Biweekly cadence",
     price: "$2,000",
     priceNote: "/ 4 weeks",
-    priceDetail: "One 10xV Core Meeting every two weeks on a standing biweekly cadence.",
-    description: "Steady, managed progress toward AI adoption. Your dedicated strategist and architect work a standing biweekly rhythm, building between sessions so every meeting starts with finished work.",
+    priceDetail: "Two 90-minute meetings per 4-week cycle, on a standing biweekly slot.",
+    description: "A steady biweekly rhythm that moves AI adoption forward without taking over your calendar. We build between meetings, so every session opens with finished work instead of a status update.",
     items: [
-      "Biweekly 90-minute 10xV Core Meeting on a standing cadence",
-      "A dedicated AI Strategist",
-      "A dedicated Automation Architect",
-      "5 hours of 10xV build time between each session",
-      "Strategy, workflow guidance, training, and team enablement as needed",
-      "Documentation and handoff for shipped work",
-      "Client portal and async support between sessions",
-      "Optional: add the Build Accelerator to double your build time",
+      "Two 90-minute 10x Core Meetings per cycle, same slot every other week",
+      "10 hours of 10xV build time per cycle, spent between meetings",
+      "One workstream at a time, run start to finish before the next begins",
+      "Your opportunity map re-scored each cycle so the next build is already scoped",
+      "Move up to Growth or Pro at any cycle boundary",
     ],
     itemsLabel: "Includes:",
-    bestFor: "Companies that want to make steady progress toward AI adoption with a practical, manageable cadence.",
+    bestFor: "Teams ready to start on AI without clearing the calendar for it.",
     featured: false,
     ctaText: "Start with 10xV Core",
     paymentLink: PAYMENT_LINKS.core,
@@ -44,20 +41,17 @@ const packages = [
     subtitle: "Weekly cadence",
     price: "$4,000",
     priceNote: "/ 4 weeks",
-    priceDetail: "One 10xV Growth Meeting every week on a standing weekly cadence.",
-    description: "Weekly progress for teams actively prioritizing AI and automation. Twice the build time of Core, with a standing weekly session to keep initiatives moving instead of stacking up.",
+    priceDetail: "Four 90-minute meetings per 4-week cycle, one standing weekly slot.",
+    description: "Weekly cadence and double the build hours of Core. Enough throughput to run two initiatives side by side instead of queuing the second behind the first.",
     items: [
-      "Weekly 90-minute 10x Core Meeting on a standing cadence",
-      "A dedicated AI Strategist",
-      "A dedicated Automation Architect",
-      "5 hours of 10xV build time between each session",
-      "Strategy, workflow guidance, training, and team enablement as needed",
-      "Documentation and handoff for shipped work",
-      "Client portal and async support between sessions",
-      "Optional: add the Build Accelerator to double your build time",
+      "Four 90-minute 10x Core Meetings per cycle, one standing slot each week",
+      "20 hours of 10xV build time per cycle, double Core",
+      "Two workstreams running in parallel without competing for build hours",
+      "Weekly checkpoints keep each build small enough to ship inside the week",
+      "Priority on build hours when something urgent lands mid-cycle",
     ],
     itemsLabel: "Includes:",
-    bestFor: "Companies actively prioritizing AI and automation that want weekly progress.",
+    bestFor: "Teams with a real automation backlog and pressure to ship it this quarter.",
     featured: true,
     ctaText: "Get 10xV Growth",
     paymentLink: PAYMENT_LINKS.growth,
@@ -68,20 +62,17 @@ const packages = [
     subtitle: "Twice-weekly cadence",
     price: "$8,000",
     priceNote: "/ 4 weeks",
-    priceDetail: "Two 10x Core Meetings every week on a standing twice-weekly cadence.",
-    description: "Multi-department velocity. Two standing sessions a week and 40 hours of build time per cycle, so several workstreams can run in parallel without waiting on each other.",
+    priceDetail: "Eight 90-minute meetings per 4-week cycle, two standing slots a week.",
+    description: "Two standing sessions a week and 40 build hours per cycle. Each department gets its own agenda and its own roadmap, so no team waits on someone else's meeting.",
     items: [
-      "Twice-weekly 90-minute 10x Core Meetings on a standing cadence",
-      "A dedicated AI Strategist",
-      "A dedicated Automation Architect",
-      "5 hours of 10xV build time between each session",
-      "Strategy, workflow guidance, training, and team enablement as needed",
-      "Documentation and handoff for shipped work",
-      "Client portal and async support between sessions",
-      "Optional: add the Build Accelerator to double your build time",
+      "Eight 90-minute 10x Core Meetings per cycle, two standing slots each week",
+      "40 hours of 10xV build time per cycle",
+      "Separate sessions per department, so ops, sales, and finance never share an agenda",
+      "Up to four workstreams live at once, each with its own owner and roadmap",
+      "Executive readout every third cycle: adoption, hours saved, what to build next",
     ],
     itemsLabel: "Includes:",
-    bestFor: "Teams that want to move faster across multiple departments.",
+    bestFor: "Multi-department rollouts where one shared session would become the bottleneck.",
     featured: false,
     ctaText: "Request 10xV Pro",
     paymentLink: PAYMENT_LINKS.pro,
@@ -92,21 +83,29 @@ const packages = [
     subtitle: "One-time",
     price: "$999",
     priceNote: "/ session",
-    priceDetail: "One 2-hour working session, scheduled when it works for you.",
-    description: "Not ready for an ongoing cadence? Book a single 2-hour 10x Core Meeting. Same team, same format, no commitment. Many clients start here to experience the format, then move into a standing cadence.",
+    priceDetail: "One 2-hour session, scheduled when it works for you.",
+    description: "One 2-hour session with the same team and the same format as a standing cadence. Most clients use it to see how we work before putting anything on the calendar.",
     items: [
-      "Single 2-hour 10x Core Meeting, scheduled when it works for you",
-      "An AI strategist leads and an automation architect builds alongside, live inside your stack",
-      "One of three focuses: opportunity mapping, team training, or a technical deep dive",
-      "No ongoing commitment",
-      "Pay per session, book another whenever you want",
+      "One 2-hour 10x Core Meeting, booked whenever you want it",
+      "You pick the focus: opportunity mapping, team training, or a technical deep dive",
+      "Your strategist leads while your architect builds live inside your own stack",
+      "You leave with a written recap and a prioritized next step",
+      "No commitment and no upsell; book another whenever you want",
     ],
     itemsLabel: "Includes:",
-    bestFor: "Companies that want to experience the format before committing to a standing cadence.",
+    bestFor: "Anyone who wants to see the format work before committing to a cadence.",
     featured: false,
     ctaText: "Book a Single Session",
     paymentLink: PAYMENT_LINKS.singleSession,
   },
+];
+
+const baselineItems = [
+  "A dedicated AI Strategist and a dedicated Automation Architect on your account",
+  "Strategy, workflow design, and hands-on team training as the work calls for it",
+  "Documentation and handoff for everything we ship, on your infrastructure",
+  "Client portal and async support between sessions",
+  "Build Accelerator add-on to double your build hours without adding meetings",
 ];
 
 const engagementSteps = [
@@ -164,7 +163,7 @@ const faqs = [
   },
   {
     question: "What happens between sessions?",
-    answer: "Every plan includes 5 hours of 10xV build time between working sessions. Your automation architect researches, builds, tests, documents, and deploys so each session starts with finished work. Add the Build Accelerator to double those hours without adding meetings to your calendar.",
+    answer: "Your automation architect keeps working: researching, building, testing, documenting, and deploying, so each meeting starts with finished work. Every standing cadence budgets 5 build hours between meetings, which is 10 hours per cycle on Core, 20 on Growth, and 40 on Pro. The Build Accelerator doubles those hours without adding meetings to your calendar.",
   },
   {
     question: "Am I locked into a contract?",
@@ -277,6 +276,18 @@ const Packages = () => {
             ))}
           </div>
 
+          <div className="mt-12 max-w-[90rem] mx-auto bg-surface border border-border rounded-lg p-8">
+            <p className="text-sm font-medium text-foreground mb-4">Every standing cadence also includes:</p>
+            <ul className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-3">
+              {baselineItems.map((item) => (
+                <li key={item} className="flex items-start gap-2">
+                  <CheckCircle2 className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" />
+                  <span className="text-muted-foreground text-sm">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           <div className="mt-16 text-center max-w-2xl mx-auto bg-surface border border-border rounded-lg p-10 relative overflow-hidden">
             <h3 className="text-2xl md:text-3xl font-bold mb-4">Not sure which cadence fits?</h3>
             <p className="font-body text-lg text-muted-foreground">
@@ -312,10 +323,10 @@ const Packages = () => {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">Build Accelerator</h2>
             <p className="font-body text-lg text-muted-foreground text-center mb-4">
-              Every plan includes 5 hours of build time between working sessions. Add the Build Accelerator at checkout to 2X your output to 10 hours.
+              Every standing cadence includes 5 hours of build time between meetings. Add the Build Accelerator at checkout to double that, and double your hours per cycle.
             </p>
             <p className="font-body text-muted-foreground text-center mb-10">
-              Your meeting cadence stays exactly the same. What changes is how much the 10xV team can build between sessions, so more of what you scope gets finished before each meeting instead of carrying over to the next cycle. If you want more built without more meetings on your calendar, this is the best path to get there.
+              Your meeting cadence does not change. What changes is how much gets built between meetings, so more of what you scope ships in the cycle you scoped it instead of rolling into the next one. If you want more built without more meetings on your calendar, this is the path.
             </p>
             <div className="bg-surface border border-border rounded-lg p-4 md:p-8 overflow-x-auto">
               <table className="w-full text-left min-w-[32rem]">
